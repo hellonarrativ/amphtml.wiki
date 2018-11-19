@@ -23,7 +23,7 @@ git add -u
 git commit -m "BAM-0000: Example commit"
 # File a PR from hellonarrativ/amphtml:BAM-0000 to hellonarrativ/amphtml:amp-smartlinks-0.1 and merge once approved.
 
-# Periodically update feature branch with latest upstream changes.
+# For maintainers (untested) -- Periodically update feature branch with latest upstream changes.
 git checkout amp-smartlinks-0.1
 git merge master
 git push origin amp-smartlinks-0.1
