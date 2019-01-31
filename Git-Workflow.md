@@ -3,7 +3,7 @@
 git clone git@github.com:hellonarrativ/amphtml.git
 cd amphtml
 git remote add upstream https://github.com/ampproject/amphtml.git
-git config user.email "example@narrativ.com"
+git config user.email "example@narrativ.com" (this is needed for CLA signing)
 
 # Pull latest upstream changes
 git checkout master
