@@ -3,6 +3,7 @@
 git clone git@github.com:hellonarrativ/amphtml.git
 cd amphtml
 git remote add upstream https://github.com/ampproject/amphtml.git
+git config user.email "example@narrativ.com"
 
 # Pull latest upstream changes
 git checkout master
